@@ -1,0 +1,25 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "二阶群仅访问零时步长一仍可走，修订后的零深度证书排除此例。",
+      "clause": "source-claim",
+      "conclusion": "对全部合格评估深度，先手胜当且仅当轮到指定胜者。",
+      "definitions": "证书节点按轮次区分指定策略选择和遍历对方应手。",
+      "dependencies": "对证书深度归纳，评估深度扣一步后仍不少于子树深度。",
+      "hypotheses": "零深度要求败方行棋且没有任何合法走法，修订后两条件同时成立。",
+      "nonvacuity": "访问完所有位置时，无合法步的败方给出有效叶子。",
+      "quantifiers": "对任意有限状态、指定策略及不小于证书深度的评估深度成立。",
+      "scope_and_credit": "第四页第三节与附录的终止检查得到保持，只证明证书可靠性。",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "795d1914d4d6af8fd46d6c0387792a190495fb54732ec2156a122171afc4f76b",
+  "repository": "lean4human/L4H-20261214-125423-F297-GordonGameWinningStrategyCertificateSoundness",
+  "reviewer_operation": "site-review-53eojoGh0FLKnY3wRjz4vHIY1HIlyR5dIqH2075GB7Y",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "对任意有限状态、指定策略及不小于证书深度的评估深度成立。证书节点按轮次区分指定策略选择和遍历对方应手。零深度要求败方行棋且没有任何合法走法，修订后两条件同时成立。对全部合格评估深度，先手胜当且仅当轮到指定胜者。二阶群仅访问零时步长一仍可走，修订后的零深度证书排除此例。访问完所有位置时，无合法步的败方给出有效叶子。对证书深度归纳，评估深度扣一步后仍不少于子树深度。第四页第三节与附录的终止检查得到保持，只证明证书可靠性。",
+  "source_digest": "3b42c2ac567e92c222a9c9100180a3ed2d7805efbc8043066de3f6815e2d8a71",
+  "target_id": "proposition"
+}
