@@ -12,18 +12,6 @@
   "targets": {
     "proposition": {
       "kind": "written-result",
-      "state": "preparing",
-      "target_digest": "ba6d82f78c7110ed07326fd42986595834b4f9d808deb4b7dc4d121399ba76e9",
-      "source": {
-        "revision": "2dddb2aa6a81c46b25c272bc035f084cfe17dcf5",
-        "path": "README.md",
-        "sha256": "3b42c2ac567e92c222a9c9100180a3ed2d7805efbc8043066de3f6815e2d8a71",
-        "authors": [
-          "Tong Niu"
-        ],
-        "locator": "Page 4, Section 3.2, winning-strategy certificates",
-        "prior_credit": "Tong Niu, study of the Gordon game on small finite groups, first arXiv edition, December 2026."
-      },
       "reading": {
         "en": {
           "statement": "A certificate that follows the designated winner’s legal choices and every legal opposing continuation determines the winner. At each leaf the opponent must be unable to move. Evaluating the game to any depth at least the certificate depth gives the certified winner.",
@@ -35,7 +23,43 @@
           "title": "Gordon 游戏必胜策略证书的可靠性",
           "value": "这个策略证书的数学模型允许独立于策略生成程序进行校验。"
         }
-      }
+      },
+      "review": {
+        "boundary_cases": "At depth zero certify a leaf only when the opponent is to move and no legal move is available.",
+        "correspondence": {
+          "conclusion": "A certificate that follows the designated winner’s legal choices and every legal opposing continuation determines the winner. At each leaf the opponent must be unable to move. Evaluating the game to any depth at least the certificate depth gives the certified winner.",
+          "correspondence": "The mathematical certificate model can be checked independently of the program that produced the strategy.",
+          "definitions": "The certificate tests the prescribed legal move on winner turns, all legal moves on opposing turns, and genuine terminality at zero depth.",
+          "hypotheses": "Take a finite state space with the Gordon legality rule. A move must use a new step and reach a new position. The certificate specifies which player is to move and bounds the length of every continuation.",
+          "reviewer": "site-review-53eojoGh0FLKnY3wRjz4vHIY1HIlyR5dIqH2075GB7Y",
+          "scope": "Page 4, Section 3.2, winning-strategy certificates",
+          "source_statement": "every terminal position has the opponent to move with no legal move"
+        },
+        "dependencies": "Lean and Mathlib finite sets, finite types and natural number arithmetic.",
+        "domains": "Finite groups represented by tables or explicit finite operations. Cyclic groups are additive residue groups.",
+        "evidence": {
+          "audit_sha256": "8d7c5721d4d7948c8c1245a52d8dd3524e2fdbc3945cd520d6262394c88b99aa",
+          "owner_pull_request": 1,
+          "proposal_sha256": "795d1914d4d6af8fd46d6c0387792a190495fb54732ec2156a122171afc4f76b"
+        },
+        "nonvacuity": "A terminal state with every position visited satisfies the losing player's leaf condition.",
+        "preparer": "site-publication-2dddb2aa6a81c46b25c272bc035f084cfe17dcf5",
+        "reviewer": "site-review-53eojoGh0FLKnY3wRjz4vHIY1HIlyR5dIqH2075GB7Y",
+        "source_sha256": "3b42c2ac567e92c222a9c9100180a3ed2d7805efbc8043066de3f6815e2d8a71",
+        "target_digest": "ba6d82f78c7110ed07326fd42986595834b4f9d808deb4b7dc4d121399ba76e9"
+      },
+      "source": {
+        "authors": [
+          "Tong Niu"
+        ],
+        "locator": "Page 4, Section 3.2, winning-strategy certificates",
+        "path": "README.md",
+        "prior_credit": "Tong Niu, study of the Gordon game on small finite groups, first arXiv edition, December 2026.",
+        "revision": "2dddb2aa6a81c46b25c272bc035f084cfe17dcf5",
+        "sha256": "3b42c2ac567e92c222a9c9100180a3ed2d7805efbc8043066de3f6815e2d8a71"
+      },
+      "state": "ready",
+      "target_digest": "ba6d82f78c7110ed07326fd42986595834b4f9d808deb4b7dc4d121399ba76e9"
     }
   }
 }
