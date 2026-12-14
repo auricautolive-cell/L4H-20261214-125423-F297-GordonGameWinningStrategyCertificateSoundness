@@ -9,5 +9,33 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261214-125423-F297-GordonGameWinningStrategyCertificateSoundness",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "written-result",
+      "state": "preparing",
+      "target_digest": "ba6d82f78c7110ed07326fd42986595834b4f9d808deb4b7dc4d121399ba76e9",
+      "source": {
+        "revision": "2dddb2aa6a81c46b25c272bc035f084cfe17dcf5",
+        "path": "README.md",
+        "sha256": "3b42c2ac567e92c222a9c9100180a3ed2d7805efbc8043066de3f6815e2d8a71",
+        "authors": [
+          "Tong Niu"
+        ],
+        "locator": "Page 4, Section 3.2, winning-strategy certificates",
+        "prior_credit": "Tong Niu, study of the Gordon game on small finite groups, first arXiv edition, December 2026."
+      },
+      "reading": {
+        "en": {
+          "statement": "A certificate that follows the designated winner’s legal choices and every legal opposing continuation determines the winner. At each leaf the opponent must be unable to move. Evaluating the game to any depth at least the certificate depth gives the certified winner.",
+          "title": "Soundness of winning strategy certificates for the Gordon game",
+          "value": "The mathematical certificate model can be checked independently of the program that produced the strategy."
+        },
+        "zh": {
+          "statement": "策略证书沿指定胜方选择的合法走法和对方的所有合法续行展开。每个叶节点都必须是对方无合法走法的局面。用不小于证书深度的任意深度计算胜负，得到的胜方均与证书一致。",
+          "title": "Gordon 游戏必胜策略证书的可靠性",
+          "value": "这个策略证书的数学模型允许独立于策略生成程序进行校验。"
+        }
+      }
+    }
+  }
 }
